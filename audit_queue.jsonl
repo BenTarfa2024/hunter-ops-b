@@ -47,3 +47,8 @@
 {"ts": "2026-12-28T19:29:52Z", "chain": "arbitrum", "address": "0xc53854FC65eC395E70AC00C94075A835E6fAb3e2", "verifiedAt": "2026-12-28T19:24:51Z", "match": "match", "balance": 0.00010100869115582}
 {"ts": "2026-12-28T19:46:10Z", "chain": "arbitrum", "address": "0xb982B041E69Daf62AC2353aA3A7C210371EcD9cd", "verifiedAt": "2026-12-28T19:41:56Z", "match": "match", "balance": 8.7801969962735e-05}
 {"ts": "2026-12-28T20:05:29Z", "chain": "ethereum", "address": "0x3431437D471822Ae2C96ab85d1169be67413A0B5", "verifiedAt": "2026-12-28T19:57:12Z", "match": "exact_match", "balance": 0.000127500000000001}
+{"ts": "2026-12-28T20:23:14Z", "chain": "ethereum", "address": "0x2aBBA19a265Bce8AAb2A7740636d3dd93647F9E7", "verifiedAt": "2026-12-28T20:19:12Z", "match": "match", "balance": 0.00185}
+{"ts": "2026-12-28T20:23:14Z", "chain": "ethereum", "address": "0x2F6Ca23FeF6dEA7C887BEA5684Bc1773E708b058", "verifiedAt": "2026-12-28T20:16:42Z", "match": "match", "balance": 99.35869796182853}
+{"ts": "2026-12-28T20:23:14Z", "chain": "ethereum", "address": "0x914B432dAD9C29C081f93D84790919335bCbd33F", "verifiedAt": "2026-12-28T20:16:42Z", "match": "match", "balance": 2012.28217151}
+{"ts": "2026-12-28T20:23:14Z", "chain": "arbitrum", "address": "0xe48C908b5b877B7eE8B8933884550386B70d778e", "verifiedAt": "2026-12-28T20:12:25Z", "match": "match", "balance": 9.0834184887882e-05}
+{"ts": "2026-12-28T20:23:15Z", "chain": "bsc", "address": "0xC065fF91Fb35d1Bb96C3777894022282eFF01A00", "verifiedAt": "2026-12-28T20:17:35Z", "match": "exact_match", "balance": 0.00375028735}
