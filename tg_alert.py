@@ -57,15 +57,16 @@ def card(title, fields):
 
 def send(text, key=None, cooldown=1800):
     """Send text to Telegram (silently ignores if not configured). Returns True if sent."""
-    tok = os.environ.get("TELEGRAM_BOT_TOKEN")
-    chat = os.environ.get("TELEGRAM_CHAT_ID")
+    # session-B bot first (@sacnogx_bot), never the session-A bot
+    tok = os.environ.get("TELEGRAM_BOT_TOKEN_B") or os.environ.get("TELEGRAM_BOT_TOKEN")
+    chat = os.environ.get("TELEGRAM_CHAT_ID_B") or os.environ.get("TELEGRAM_CHAT_ID")
     if not tok or not chat:
         try:
             sys.path.insert(0, BASE)
             from secrets_util import load
             s = load()
-            tok = tok or s.get("TELEGRAM_BOT_TOKEN")
-            chat = chat or s.get("TELEGRAM_CHAT_ID")
+            tok = tok or s.get("TELEGRAM_BOT_TOKEN_B") or s.get("TELEGRAM_BOT_TOKEN")
+            chat = chat or s.get("TELEGRAM_CHAT_ID_B") or s.get("TELEGRAM_CHAT_ID")
         except Exception:
             pass
     if not tok or not chat:

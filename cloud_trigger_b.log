@@ -139,3 +139,6 @@
 [2026-12-28T14:50:50Z] DISPATCH tvl_drop.yml
 [2026-12-28T14:51:03Z] DISPATCH upgrade_watch.yml
 [2026-12-28T14:51:51Z] DISPATCH approvals.yml
+[2026-12-28T14:52:17Z] DISPATCH whale_flows.yml
+[2026-12-28T14:52:31Z] DISPATCH yields_anomaly.yml
+[2026-12-28T14:53:16Z] DISPATCH liquidation_scan.yml

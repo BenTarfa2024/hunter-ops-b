@@ -82,8 +82,8 @@ def main():
 def _tg_conf():
     p = r"C:\Users\FUJITSU\.config\opencode\.secrets\crypto-secrets.sh"
     t = open(p, encoding="utf-8", errors="ignore").read()
-    m1 = re.search(r'TELEGRAM_BOT_TOKEN=["\']?([^\s"\']+)', t)
-    m2 = re.search(r'TELEGRAM_CHAT_ID=["\']?([^\s"\']*)', t)
+    m1 = re.search(r'TELEGRAM_BOT_TOKEN_B=["\']?([^\s"\']+)', t) or re.search(r'TELEGRAM_BOT_TOKEN=["\']?([^\s"\']+)', t)
+    m2 = re.search(r'TELEGRAM_CHAT_ID_B=["\']?([^\s"\']*)', t) or re.search(r'TELEGRAM_CHAT_ID=["\']?([^\s"\']*)', t)
     return (m1.group(1) if m1 else None), (m2.group(1) if m2 else None)
 
 
