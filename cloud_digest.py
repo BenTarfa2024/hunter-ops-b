@@ -88,6 +88,7 @@ def _tg_conf():
 
 
 def send_telegram(sections):
+    return None  # DISABLED: routine Telegram off (confirmed-vuln alerts only, via tg_alert.py)
     """Send ONLY high-probability-of-vulnerability items to Telegram.
 
     Criteria (high signal only):

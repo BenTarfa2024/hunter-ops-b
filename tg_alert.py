@@ -10,6 +10,10 @@ import urllib.request
 BASE = os.path.dirname(os.path.abspath(__file__))
 DEDUPE = os.path.join(BASE, "tg_alert_dedupe.json")
 
+# Telegram is ONLY for CONFIRMED vulnerabilities (manual use).
+# Leave False; set True (or env TG_ENABLED=1) only when sending a confirmed finding.
+TG_ENABLED = False
+
 
 def _load():
     try:
@@ -70,6 +74,8 @@ def send(text, key=None, cooldown=1800):
         except Exception:
             pass
     if not tok or not chat:
+        return False
+    if not (TG_ENABLED or os.environ.get("TG_ENABLED") == "1"):
         return False
     k = str(key) if key else str(hash(text))
     d = _load()

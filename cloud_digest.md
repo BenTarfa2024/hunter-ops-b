@@ -1,36 +1,40 @@
-# hunter-ops-b cloud digest — 2026-12-28 14:34:52 UTC
+# hunter-ops-b cloud digest — 2026-12-28 16:43:06 UTC
 
-## sourcify_new.yml  run=52315922265 completed/success 2026-12-28T14:31:34Z
+## sourcify_new.yml  run=52339415597 completed/success 2026-12-28T16:42:04Z
 ## sourcify new bsc (chain 56): 40 newest verified
   | verifiedAt | address | match |
-  | 2026-12-28T14:29:34Z | `0x895069D30f7c980fA2851E35EfE3a80737EAf622` | exact_match |
-  | 2026-12-28T14:29:21Z | `0xa201CAb3B25aaaFa74124C6BD1F5A0F18D7656eA` | exact_match |
-  | 2026-12-28T14:25:18Z | `0x262708Cd580114D59D4B459459884dc744713909` | exact_match |
-  | 2026-12-28T14:25:01Z | `0x7dd0C0A432D83e6e5845C2c3Bbf4F9463D8B7eBa` | exact_match |
-  | 2026-12-28T14:05:05Z | `0x26aAB775C28Dd4AfD1ea152d91e0c42045F45919` | exact_match |
-  | 2026-12-28T14:04:50Z | `0xd9A2b5236C8d5B09f8057AfFe4D50B6740eDc047` | exact_match |
-  | 2026-12-28T13:54:23Z | `0xD6cD64A5eA6030E040e8766205962dAa61cfaa0d` | exact_match |
-  | 2026-12-28T13:53:22Z | `0x035F68190E8601F9b2C74D799d900dB88A807F41` | exact_match |
-  | 2026-12-28T13:50:50Z | `0x127245F0249d0b8C9C28d03020F1aE2aAE4FB005` | exact_match |
-  | 2026-12-28T13:50:48Z | `0xE1119c70C50C9488C0a428E16Efb04FeAc46D01f` | exact_match |
-  | 2026-12-28T13:50:46Z | `0x6F907d892f441C5074d343B7E477C743e71148Df` | exact_match |
-## sourcify new avalanche (chain 43114): 40 newest verified
-## sourcify new ethereum (chain 1): 40 newest verified
-## sourcify new base (chain 8453): 40 newest verified
-## sourcify new polygon (chain 137): 40 newest verified
-## sourcify new arbitrum (chain 42161): 40 newest verified
+  | 2026-12-28T16:38:44Z | `0x92c2fe079d41a149560b8712bC61D3D61f3360E9` | exact_match |
+  | 2026-12-28T16:36:57Z | `0x01740d305D77dd2e8978b7Fda58e2F6851Fe61D6` | exact_match |
+  | 2026-12-28T16:35:38Z | `0x7570BFD89A22B366d6EEfC8fD5ADE8C346a2eeF0` | exact_match |
+  | 2026-12-28T16:32:46Z | `0xD906fD96226B72Ca6592C4F992ECAF8931854F23` | exact_match |
+  | 2026-12-28T16:29:10Z | `0x48c55F4908E1fb7Ce2e9133e0199B0d17e95201C` | exact_match |
+  | 2026-12-28T16:25:29Z | `0x910CEd34d3a1EE5F3C470bF7b4887D9bCa3D2d4A` | exact_match |
+  | 2026-12-28T16:17:49Z | `0xDbcFF9BF02bad49b01F8546267C023044d963d53` | exact_match |
+  | 2026-12-28T16:17:41Z | `0x0e2480AA04F9F525947D6b5b5Db7078F5DDED9f4` | exact_match |
+  | 2026-12-28T16:17:41Z | `0xB4F06EE6Beaf2E5488fE032705A8623ADC0B229c` | exact_match |
+  | 2026-12-28T16:16:48Z | `0xf123F63bC0999A6d703C7A9DcdfDD4417a9BD9ac` | exact_match |
+  | 2026-12-28T16:16:39Z | `0xBBF1909af47A7088A7EAdBd2e71dD98A42681aBa` | exact_match |
 ## sourcify new optimism (chain 10): 40 newest verified
+## sourcify new avalanche (chain 43114): 40 newest verified
+## sourcify new polygon (chain 137): 40 newest verified
+## sourcify new base (chain 8453): 40 newest verified
+## sourcify new arbitrum (chain 42161): 40 newest verified
+## sourcify new ethereum (chain 1): 40 newest verified
 
-## tvl_drop.yml  run=52316153619 completed/success 2026-12-28T14:32:52Z
-## tvl_drop d1: 2 protocols with change_1d <= -25.0% and tvl >= 5000000
+## tvl_drop.yml  run=52338713151 completed/success 2026-12-28T16:38:03Z
+## tvl_drop d1: 4 protocols with change_1d <= -25.0% and tvl >= 5000000
   | protocol | chain | category | tvl_usd | d1% |
-  | Morpho Midnight (`morpho-midnight`) | Multi-Chain | Lending | 92605747 | -48.0 |
-  | HashKey Exchange (`hashkey-exchange`) | Multi-Chain | CEX | 374903936 | -35.2 |
-## tvl_drop h1: 0 protocols with change_1h <= -25.0% and tvl >= 5000000
+  | Liminal Basis (`liminal-basis`) | Hyperliquid L1 | Basis Trading | 13451330 | -47.3 |
+  | Morpho Midnight (`morpho-midnight`) | Multi-Chain | Lending | 96152502 | -46.0 |
+  | HashKey Exchange (`hashkey-exchange`) | Multi-Chain | CEX | 376506135 | -35.0 |
+  | IPOR Fusion (`ipor-fusion`) | Multi-Chain | Onchain Capital Allocator | 49450749 | -29.6 |
+## tvl_drop h1: 2 protocols with change_1h <= -25.0% and tvl >= 5000000
   | protocol | chain | category | tvl_usd | h1% |
+  | Liminal Basis (`liminal-basis`) | Hyperliquid L1 | Basis Trading | 13451330 | -47.4 |
+  | IPOR Fusion (`ipor-fusion`) | Multi-Chain | Onchain Capital Allocator | 49450749 | -28.5 |
 
-## yields_anomaly.yml  run=52316268731 completed/success 2026-12-28T14:33:31Z
-## yields_anomaly big_tvl tvl>=50M (pools=18956, selected=335)
+## yields_anomaly.yml  run=52339519149 completed/success 2026-12-28T16:42:39Z
+## yields_anomaly big_tvl tvl>=50M (pools=18941, selected=335)
   | pool | project | chain | symbol | tvlUsd | apy | apyBase | apyReward | ilRisk | meta |
   | `b2e5aa92-2b36-5dc3-919b-2503cbfc3e1a` | dedust | TON | GOVNO-GRAM | 46767386435 | 0.00 | 0 | None | yes |  |
   | `78259b6c-0001-5b58-800c-0eb2c2168be1` | dedust | TON | DEANON-GRAM | 33549925984 | 3.59 | 3.58609 | None | yes |  |
@@ -43,35 +47,54 @@
   | `65d6678b-0d63-57f5-9bbe-b0df84c31d12` | dedust | TON | ARBUZ-UNIC | 28669723864 | 49.61 | 49.61468 | None | yes |  |
   | `466af398-ebe9-5436-9111-5c4e81106c8a` | dedust | TON | CTIDAO-DUST | 28238549947 | 5.37 | 5.36933 | None | yes |  |
   | `ae957264-f8d6-533b-8a53-6faa381e9a4b` | dedust | TON | PLANKTON-HYDRA | 25275120552 | 0.00 | 0 | None | yes |  |
-## yields_anomaly high_apy tvl>=1000000 apy>=100 (pools=18956, selected=15)
+## yields_anomaly high_apy tvl>=1000000 apy>=100 (pools=18941, selected=17)
 
-## whale_flows.yml  run=52316225720 completed/success 2026-12-28T14:33:17Z
+## whale_flows.yml  run=52339204155 completed/success 2026-12-28T16:40:52Z
 ## whale_flows arbitrum: no watchlist addresses
 ## whale_flows base: no watchlist addresses
-## whale_flows ethereum: 0 large transfers in blocks 26729382..26729442 (watch=19 addrs, chunk_fails=0)
+## whale_flows ethereum: 0 large transfers in blocks 26730017..26730077 (watch=19 addrs, chunk_fails=0)
   | block | token | amount | from | to |
 
-## liquidation_scan.yml  run=52315894228 completed/success 2026-12-28T14:31:24Z
+## liquidation_scan.yml  run=52339131987 completed/success 2026-12-28T16:40:28Z
 
-## upgrade_watch.yml  run=52316184481 completed/success 2026-12-28T14:33:03Z
-## upgrade_watch base: 2 Upgraded events in blocks 76389796..76390096
+## upgrade_watch.yml  run=52338951118 completed/success 2026-12-28T16:39:27Z
+## upgrade_watch bsc: 2 Upgraded events in blocks 142017144..142017444
   | block | proxy | new impl | tx |
-  | 76389949 | `0x638882c7c4ab53536716468ba02e7cb9575a46ec` | `0x813d4a8747f5f2f67510f7ff364a6a46450ca2f0` | `0x26555c37ea5770816dfa80f29b52f894f092a9b6dd127392582a280a17a16f92` |
-  | 76390042 | `0x21e00bd57293a17467f454c4e32efc034df2a428` | `0x000100abaad02f1cfc8bbe32bd5a564817339e72` | `0x81be2ba1fc08badabeac36038def73acc0d9a091a62bee3afa57abbbffb97940` |
-## upgrade_watch optimism: 0 Upgraded events in blocks 161434508..161434808
+  | 142017289 | `0xa7f183ab6311c71ae42bbc4805f56d50b1079555` | `0x68f2a9688bcfa153939d15e593ac675b466a8146` | `0x118a5395a6d6e33a4cf2b673bff90c903e4706db6877043a27782fe55c742381` |
+  | 142017325 | `0xc076ebe5a36b7743acfdd288450d2cc8f9cbf45a` | `0x23ee5dd38d902cabba4f0229532f1eb1b0346673` | `0xc2742134a92aeb2cdc3919285146933343c9eb4bf63b836933dc3550dc799017` |
+## upgrade_watch base: 1 Upgraded events in blocks 76427704..76428004
   | block | proxy | new impl | tx |
-## upgrade_watch polygon: 1 Upgraded events in blocks 99841616..99841916
+  | 76427814 | `0x2da3cb4fa9b620ec7f4361800a0df7390b64d81d` | `0x000100abaad02f1cfc8bbe32bd5a564817339e72` | `0xd1f0fb071a366f08c617d0fef69c4117cb18ca9e7c8d7f5f68974422ebd841c5` |
+## upgrade_watch avalanche: 0 Upgraded events in blocks 104309899..104310199
   | block | proxy | new impl | tx |
-  | 99841691 | `0xca08db968a75ff457c4dd37367d41045a70614af` | `0x9c6e09bc32d1e012dcaa2623e66d2cc9860c1aed` | `0x412ff43528becd209f46c1b7c6737e8720af792b135308221196d5c101b90790` |
-## upgrade_watch arbitrum: 0 Upgraded events in blocks 537466445..537466745
+## upgrade_watch ethereum: 43 Upgraded events in blocks 26729770..26730070
   | block | proxy | new impl | tx |
-## upgrade_watch bsc: 0 Upgraded events in blocks 142000304..142000604
-  | block | proxy | new impl | tx |
-## upgrade_watch ethereum: 51 Upgraded events in blocks 26729141..26729441
-  | block | proxy | new impl | tx |
-  | 26729158 | `0x4244dad732d746f7619236275d908bac91c3dc4f` | `0xaaf16358336a5e292b1d70057f99c3f2e8241c63` | `0x82c072c4985144f63c23e247e4997ac4ec59b2a31826b60c6a3713625c005da7` |
-  | 26729179 | `0x7070df185b3aaf4f745baac2c3a56e056a0db1cd` | `0x000100abaad02f1cfc8bbe32bd5a564817339e72` | `0x0450f394f281b1c8d586d8e6569b2f1a561528b00e41418dd8fe626ce263e267` |
-  | 26729183 | `0x8a9c00db41ae994a7dc93cb94c8e9b3aca42c74c` | `0xaaf16358336a5e292b1d70057f99c3f2e8241c63` | `0x74e5c77b98afd6838dae4baef984703548c5c9f260c491f179682746cd65be39` |
-## upgrade_watch avalanche: 1 Upgraded events in blocks 104301915..104302215
+  | 26729778 | `0xb56edebeaf5e1e3065e771b273b6972cc28ce2bf` | `0x000100abaad02f1cfc8bbe32bd5a564817339e72` | `0x29ba381721e24d184dc8d1989cfa551a1280d3526815d3043d434ef7ab445ff4` |
+  | 26729783 | `0x918851ee0c06b46a09d6ce979eb314518a824719` | `0x9c6e09bc32d1e012dcaa2623e66d2cc9860c1aed` | `0x1072f2c31a645b2455f3c1b365a14915c99b3109f74dd59bb25710664e67f2f1` |
+  | 26729788 | `0x6e0a8868c6a6035dad247e1fc2a5981bd80dd113` | `0x116f462fa078ec0009e9b25dcd60309e70aac4f4` | `0x4762abeb2b49d56ed26846e8b6b1cad17bebd8e442bfba2a7ed408a2e4cf21a7` |
+  | 26729791 | `0x21c5e1b635898be4e8541b4c18677b927450409a` | `0x565b0f456a04ac9b48758190e90030623cff57c5` | `0x04b5c56414e4a1d3aa5239051c4590783beee396e023fe9cc508419d9606c9f8` |
+  | 26729798 | `0xe47984c10d04c5f3500da76dd59e8ebed87c5194` | `0x000100abaad02f1cfc8bbe32bd5a564817339e72` | `0x32d6ed83fc1443521fe42ad6ab4937073181b3f0ac32c7b76dfa2e2214eb534f` |
+## upgrade_watch arbitrum: 1 Upgraded events in blocks 537494240..537494540
+## upgrade_watch optimism: 0 Upgraded events in blocks 161438300..161438600
+## upgrade_watch polygon: 2 Upgraded events in blocks 99846661..99846961
 
-## approvals.yml  run=52316844978 queued/ 2026-12-28T14:36:42Z
+## approvals.yml  run=52339710251 completed/success 2026-12-28T16:43:45Z
+## approvals bsc: 1059 large approvals (>= 2^200) in blocks 142017917..142018017 (chunk fails=2)
+  | block | token | owner | spender | value |
+  | 142018016 | `0x55d398326f99059ff775485246999027b3197955` | `0xf2a6d9f5ed9c0845750a619d25c576dab0d8fbba` | `0x8bc070bedab741406f4b1eb65a72bee27894b689` | 11579208923731619542357098500868790785326998466564056381394497922
+  | 142018016 | `0x55d398326f99059ff775485246999027b3197955` | `0xf2a6d9f5ed9c0845750a619d25c576dab0d8fbba` | `0x8bc070bedab741406f4b1eb65a72bee27894b689` | 11579208923731619542357098500868790785326998466564056381394681922
+  | 142018016 | `0x55d398326f99059ff775485246999027b3197955` | `0xff9422f9f92f08ded0cfd5982bfc5e809045a319` | `0x8bc070bedab741406f4b1eb65a72bee27894b689` | 11579208923731619542357098500868790785326998466564056209434079085
+  | 142018016 | `0x55d398326f99059ff775485246999027b3197955` | `0xff9422f9f92f08ded0cfd5982bfc5e809045a319` | `0x8bc070bedab741406f4b1eb65a72bee27894b689` | 11579208923731619542357098500868790785326998466564056209434647928
+  | 142018016 | `0x98c1fc3ec09ff4a1f68eb27b1d5ecca101d47777` | `0x3e62e6b1d3f22408f24f052b5451cdaee061badc` | `0x02201e6f13c41506c7bb635d7543f98826229ab7` | 11579208923731619542357098500868790785326998466564056403945758400
+  | 142018017 | `0x55d398326f99059ff775485246999027b3197955` | `0x1fa49d183d2d3b7e1b119f93e9a6713dbd58d5fc` | `0x8bc070bedab741406f4b1eb65a72bee27894b689` | 11579208923731619542357098500868790785326998466564056395454303762
+  | 142018017 | `0x55d398326f99059ff775485246999027b3197955` | `0x37402073c0d7d3c2b45b7bbf73e175acb21c64b0` | `0x8bc070bedab741406f4b1eb65a72bee27894b689` | 11579208923731619542357098500868790785326998466564054366175364125
+  | 142018017 | `0x55d398326f99059ff775485246999027b3197955` | `0x463e96384187f4982fb22f615c9f85f275fec734` | `0x8bc070bedab741406f4b1eb65a72bee27894b689` | 11579208923731619542357098500868790785326998466564056383497977424
+  | 142018017 | `0x55d398326f99059ff775485246999027b3197955` | `0x473bad2ee3b89583e8a7ead782ce497b4aa08e37` | `0x8bc070bedab741406f4b1eb65a72bee27894b689` | 11579208923731619542357098500868790785326998466564056403601524684
+  | 142018017 | `0x55d398326f99059ff775485246999027b3197955` | `0x7f634681407f60daf0a3ee67aac4aa0667f0cb03` | `0x8bc070bedab741406f4b1eb65a72bee27894b689` | 11579208923731619542357098500868790785326998466564053295353485112
+  | 142018017 | `0x55d398326f99059ff775485246999027b3197955` | `0x7f634681407f60daf0a3ee67aac4aa0667f0cb03` | `0x8bc070bedab741406f4b1eb65a72bee27894b689` | 11579208923731619542357098500868790785326998466564053295356751778
+## approvals ethereum: 714 large approvals (>= 2^200) in blocks 26729991..26730091 (chunk fails=0)
+## approvals optimism: 15 large approvals (>= 2^200) in blocks 161438628..161438728 (chunk fails=0)
+## approvals base: 13 large approvals (>= 2^200) in blocks 76429194..76429294 (chunk fails=0)
+## approvals polygon: 1229 large approvals (>= 2^200) in blocks 99847034..99847134 (chunk fails=0)
+## approvals arbitrum: 22 large approvals (>= 2^200) in blocks 537495348..537495448 (chunk fails=0)
+## approvals avalanche: 2 large approvals (>= 2^200) in blocks 104310343..104310443 (chunk fails=0)
