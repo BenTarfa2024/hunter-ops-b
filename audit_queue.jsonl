@@ -43,3 +43,4 @@
 {"ts": "2026-12-28T18:56:21Z", "chain": "arbitrum", "address": "0x56403f48Caf5d04A98887F042E498F714bd05007", "verifiedAt": "2026-12-28T18:53:31Z", "match": "match", "balance": 8.8053573681182e-05}
 {"ts": "2026-12-28T18:56:21Z", "chain": "arbitrum", "address": "0xF3e7aa4E079A6Cc958f970cc2412847066686D8C", "verifiedAt": "2026-12-28T18:52:51Z", "match": "match", "balance": 8.8053573681182e-05}
 {"ts": "2026-12-28T18:56:21Z", "chain": "arbitrum", "address": "0xf1138474104E5A110e99352E8e7C5f719d2863d5", "verifiedAt": "2026-12-28T18:51:06Z", "match": "match", "balance": 4.09554564036e-05}
+{"ts": "2026-12-28T19:13:01Z", "chain": "avalanche", "address": "0xFee97c6f9Bce786A08b1252eAc9223057508c760", "verifiedAt": "2026-12-28T19:01:17Z", "match": "match", "balance": 0.06507951567290456}
