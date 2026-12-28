@@ -21,7 +21,4 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python yields_ci.py --mode ${{ matrix.mode }} --min-tvl 1000000 --min-apy 100 --top 30
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - run: python yields_ci.py --mode ${{ matrix.mode }} --min-tvl 1000000 --min-apy 100 --top 30 | tee -a "$GITHUB_STEP_SUMMARY"

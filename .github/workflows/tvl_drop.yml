@@ -21,7 +21,4 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python tvl_drop_ci.py --window ${{ matrix.window }} --min-tvl 5000000 --drop 25 --top 25
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - run: python tvl_drop_ci.py --window ${{ matrix.window }} --min-tvl 5000000 --drop 25 --top 25 | tee -a "$GITHUB_STEP_SUMMARY"

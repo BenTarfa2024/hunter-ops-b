@@ -21,7 +21,4 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python whale_flows_ci.py --chain ${{ matrix.chain }} --blocks 60 --chunk 30 --top 30
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - run: python whale_flows_ci.py --chain ${{ matrix.chain }} --blocks 60 --chunk 30 --top 30 | tee -a "$GITHUB_STEP_SUMMARY"

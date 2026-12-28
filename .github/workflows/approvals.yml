@@ -21,7 +21,4 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python approvals_ci.py --chain ${{ matrix.chain }} --blocks 100 --chunk 25 --min-bits 200
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - run: python approvals_ci.py --chain ${{ matrix.chain }} --blocks 100 --chunk 25 --min-bits 200 | tee -a "$GITHUB_STEP_SUMMARY"
