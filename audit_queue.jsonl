@@ -27,3 +27,5 @@
 {"ts": "2026-12-28T17:11:55Z", "chain": "arbitrum", "address": "0x472469B4cFf2126bC33A858545a132ABbf6cf884", "verifiedAt": "2026-12-28T16:57:11Z", "match": "match", "balance": 8.9734628032216e-05}
 {"ts": "2026-12-28T17:28:09Z", "chain": "arbitrum", "address": "0xCe99f57897C1aade7F8F46579906B25f3D3B3B53", "verifiedAt": "2026-12-28T17:20:01Z", "match": "match", "balance": 9.5200785535856e-05}
 {"ts": "2026-12-28T17:28:09Z", "chain": "arbitrum", "address": "0x2C0DA5Ab65511838996b0BB5a48c22094951b04d", "verifiedAt": "2026-12-28T17:15:16Z", "match": "match", "balance": 9.5200785535856e-05}
+{"ts": "2026-12-28T17:44:38Z", "chain": "ethereum", "address": "0x4B229CDa16f4fc579aC1b551644DA0466CAEEEfa", "verifiedAt": "2026-12-28T17:33:30Z", "match": "match", "balance": 5.0167691536894e-05}
+{"ts": "2026-12-28T17:44:39Z", "chain": "arbitrum", "address": "0xa63C7A50A7D6cC2228D1216E37129932489706D8", "verifiedAt": "2026-12-28T17:37:41Z", "match": "match", "balance": 4.09554564036e-05}
