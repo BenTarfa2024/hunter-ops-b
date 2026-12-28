@@ -1,0 +1,24 @@
+name: admin_watch
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  admin_watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      max-parallel: 7
+      matrix:
+        chain: [ethereum, base, arbitrum, optimism, polygon, bsc, avalanche]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python admin_watch_ci.py --chain ${{ matrix.chain }} --blocks 300 --chunk 100 | tee -a "$GITHUB_STEP_SUMMARY"

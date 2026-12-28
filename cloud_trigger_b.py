@@ -24,7 +24,7 @@ STATE = os.path.join(BASE, "cloud_trigger_b_state.json")
 
 REPO = "BenTarfa2024/hunter-ops-b"
 # workflow file name -> interval minutes
-SCHED = {"approvals.yml": 5, "liquidation_scan.yml": 5, "sourcify_new.yml": 5, "tvl_drop.yml": 5, "upgrade_watch.yml": 5, "whale_flows.yml": 5, "yields_anomaly.yml": 5}
+SCHED = {"approvals.yml": 5, "liquidation_scan.yml": 5, "sourcify_new.yml": 5, "tvl_drop.yml": 5, "upgrade_watch.yml": 5, "whale_flows.yml": 5, "yields_anomaly.yml": 5, "auto_triage.yml": 15, "admin_watch.yml": 10}
 
 for i, a in enumerate(sys.argv):
     if a == "--repo" and i + 1 < len(sys.argv):

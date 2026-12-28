@@ -142,3 +142,11 @@
 [2026-12-28T14:52:17Z] DISPATCH whale_flows.yml
 [2026-12-28T14:52:31Z] DISPATCH yields_anomaly.yml
 [2026-12-28T14:53:16Z] DISPATCH liquidation_scan.yml
+[2026-12-28T14:55:35Z] DISPATCH sourcify_new.yml
+[2026-12-28T14:56:52Z] DISPATCH upgrade_watch.yml
+[2026-12-28T14:57:34Z] DISPATCH approvals.yml
+[2026-12-28T14:58:07Z] DISPATCH whale_flows.yml
+[2026-12-28T14:58:21Z] DISPATCH yields_anomaly.yml
+[2026-12-28T14:59:10Z] DISPATCH liquidation_scan.yml
+[2026-12-28T14:59:26Z] DISPATCH tvl_drop.yml
+[2026-12-28T15:01:28Z] DISPATCH sourcify_new.yml
