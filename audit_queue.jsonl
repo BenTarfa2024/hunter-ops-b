@@ -55,3 +55,4 @@
 {"ts": "2026-12-28T20:40:55Z", "chain": "arbitrum", "address": "0xAA84995eB60E16E4307dac4A7BB1a3023d4436B4", "verifiedAt": "2026-12-28T20:38:37Z", "match": "match", "balance": 9.0303334490335e-05}
 {"ts": "2026-12-28T20:40:57Z", "chain": "bsc", "address": "0xa84B8D3893De6e9922f2B29bE1e1b115845F5E72", "verifiedAt": "2026-12-28T20:40:12Z", "match": "exact_match", "balance": 0.007}
 {"ts": "2026-12-28T20:57:32Z", "chain": "bsc", "address": "0x68224F668083c29e9800Be2a646d42d18cedF7e2", "verifiedAt": "2026-12-28T20:42:15Z", "match": "exact_match", "balance": 0.0051}
+{"ts": "2026-12-28T21:14:04Z", "chain": "bsc", "address": "0x6feEbbEbC07BcB90bd1Ac8b0CF9BaA4f0fF2B46f", "verifiedAt": "2026-12-28T21:07:47Z", "match": "exact_match", "balance": 0.39320136}
